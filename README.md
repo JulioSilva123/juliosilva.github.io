@@ -1,14 +1,18 @@
 # juliosilva.github.io
-Site Pessoal do GitHub
 
+Site pessoal de **Julio Silva** - Profissional de TI com 25 anos de experiência.
 
+## 🔗 Acesse
 
----
-#
-# By default, content added below the "---" mark will appear in the home page
-# between the top bar and the list of recent posts.
-# To change the home page layout, edit the _layouts/home.html file.
-# See: https://jekyllrb.com/docs/themes/#overriding-theme-defaults
-#
-layout: home
----
+[https://juliosilva123.github.io](https://juliosilva123.github.io)
+
+## 🛠️ Tecnologia
+
+- Jekyll com tema Minima (dark mode)
+- Hospedado no GitHub Pages
+
+## 📧 Contato
+
+- Email: juliofederal@outlook.com.br
+- LinkedIn: [Julio Silva](https://www.linkedin.com/in/julio-silva-%E2%88%B4-27704812b/)
+- GitHub: [juliosilva123](https://github.com/juliosilva123)
